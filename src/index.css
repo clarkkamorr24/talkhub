@@ -1,0 +1,143 @@
+/* Global */
+
+* {
+  font-family: 'Urbanist', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Chats Page */
+
+.chats-page {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100vw;
+  height: 100vh;
+}
+
+.nav-bar {
+  display: flex;
+  height: 70px;
+  background-color: #1092E4;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.nav-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-right span {
+  color: white;
+}
+
+.user-profile {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+
+.logo-tab {
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+}
+
+.logout-tab {
+  display: flex;
+  align-items: center;
+  background-color: rgb(228, 233, 233);
+  padding: 10px;
+  border-radius: 50%;
+  margin-left: 20px;
+  color: black;
+  cursor: pointer;
+}
+
+.logout-tab:hover {
+  color:white;
+  background-color: #81c4ee;
+}
+
+
+::-webkit-scrollbar {
+  width: 0;
+  /* Remove scrollbar space */
+  background: transparent;
+  /* Optional: just make scrollbar invisible */
+}
+
+/* Login Page */
+
+#login-page {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+}
+
+#login-card {
+  display: flex;
+  flex-direction: column;
+  margin-top: 200px;
+  padding: 50px;
+  text-align: center;
+  border-radius: 22px;
+  gap: 50px;
+}
+
+#login-card h2 {
+  color: black;
+  font-size: 100px;
+
+}
+
+.login-button {
+  cursor: pointer;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: inline-block;
+  font-size: 18px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.button-container span{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.facebook {
+  background-color: #3b5998;
+}
+
+.google {
+  background-color: green;
+  color: white;
+}
+
+#loading-container {
+  position: absolute;
+  top: 0px;
+  bottom: 0px;
+  left: 0px;
+  right: 0px;
+  background-color: rgb(255, 255, 255, 0.22);
+}
+
+#loading-icon {
+  font-size: 66px;
+  position: relative;
+  left: calc(50vw - 33px);
+  top: calc(50vh - 22px);
+}
